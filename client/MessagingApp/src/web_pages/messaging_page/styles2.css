@@ -1,0 +1,290 @@
+/*Whole Page*/
+.wholePage2 {
+    display: flex;
+    flex-direction: column;
+}
+.wholePage2 .contentContainer {
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 90vh;
+    padding: 0px;
+}
+.wholePage2 .headerContainer {
+    display: flex;
+    width: 100vw;
+    height: 10vh;
+}
+
+/*Header*/
+.headerContainer .searchBarContainer {
+    background-color: #291C0E;
+    display: flex;
+    padding: 6px;
+    width: 25vw;
+    height: 100%;
+}
+.headerContainer .navbarContainer {
+    background-color: #291C0E;
+    display: flex;
+    justify-content: center;
+    padding: 6px;
+    width: 50vw;
+    height: 100%;
+}
+.headerContainer .moreSettingsContainer {
+    background-color: #291C0E;
+    display: flex;
+    justify-content: right;
+    padding: 6px;
+    width: 25vw;
+    height: 100%;
+}
+
+/*Navigation Bar*/
+.navbarContainer button {
+    background-color: wheat;
+    box-shadow: none;
+    border: none;
+    border-radius: 20px;
+    margin: 0px 3px;
+    width: 110px;
+    height: 100%;
+}
+
+/*More settings*/
+.moreSettingsContainer .customize {
+    background-color: wheat;
+    border-radius: 50%;
+    cursor: pointer;
+
+    aspect-ratio: 1 / 1;
+    height: 100%;
+}
+.moreSettingsContainer .notification {
+    background-color: wheat;
+    border-radius: 50%;
+    margin-left: 6px;
+    cursor: pointer;
+
+    aspect-ratio: 1 / 1;
+    height: 100%;
+}
+.moreSettingsContainer .profile {
+    background-color: wheat;
+    border-radius: 50%;
+    margin-left: 6px;
+    cursor: pointer;
+
+    aspect-ratio: 1 / 1;
+    height: 100%;
+}
+
+/*SearchBar*/
+.searchBarContainer .logo {
+    background-color: whitesmoke;
+    border-radius: 100%;
+
+    aspect-ratio: 1 / 1;
+    height: 100%;
+}
+.searchBarContainer .searchBar {
+    background-color: wheat;
+    box-shadow: none;
+    border-radius: 50px;
+    margin-left: 6px;
+
+    width: 100%;
+    height: 100%;
+}
+
+/*Content*/
+.contentContainer .chatsContainer {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    width: 25%;
+    height: 100%;
+}
+.contentContainer .conversationContainer {
+    background-color: #6E473B;
+    padding: 15px;
+    display: flex;
+    width: 75%;
+    height: 100%;
+}
+
+/*Contains all your friends*/
+.chatsHeaderContainer h1 {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.chatsContainer .chatsHeaderContainer {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    width: 100%;
+    height: 8%;
+}
+.chatsContainer .chatsNavbarContainer {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+
+    width: 100%;
+    height: 17%;
+}
+.chatsContainer .friendsContainer {
+    background-color: #A78D78;
+
+    width: 100%;
+    height: 75%;
+}
+
+/*Chats navigation bar*/
+.chatsNavbarContainer .chatsSearchBar {
+    background-color: wheat;
+    border-radius: 50px;
+    width: 100%;
+    height: 80px;
+}
+.chatsNavbarContainer .navbar {
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.navbar .all {
+    border-radius: 50px;
+    margin-right: 2.5px;
+    cursor: pointer;
+    padding: 10px 15px;
+
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: bolder;
+}
+.navbar .unread {
+    border-radius: 50px;
+    margin-right: 2.5px;
+    margin-left: 2.5px;
+    cursor: pointer;
+    padding: 10px 15px;
+
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: bolder;
+}
+.navbar .groups {
+    border-radius: 50px;
+    margin-left: 2.5px;
+    cursor: pointer;
+    padding: 10px 15px;
+
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: bolder;
+    transition: 0.5s;
+}
+.navbar div:hover {
+    background-color: #ba9d748b;
+}
+
+/*The chat and info cards container*/
+.conversationContainer .mainConversationContainer {
+    background-color: #E1D4C2;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    margin-right: 15px;
+    width: 67.5%;
+    height: 100%;
+}
+.conversationContainer .infoConversationContainer {
+    background-color: #E1D4C2;
+    border-radius: 10px;
+    display: flex;
+    width: 32.5%;
+    height: 100%;
+}
+
+/*Conversation Card*/
+.mainConversationContainer .conversationHeader {
+    background-color: #bd8c59;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px 10px 0px 0px;
+    padding: 5px 20px 5px 20px;
+
+    width: 100%;
+    height: 12%;
+}
+.mainConversationContainer .mainConversation {
+    background-color: #E1D4C2;
+
+    width: 100%;
+    height: 80%;
+}
+.mainConversationContainer .chatInputContainer {
+    border-radius: 0px 0px 10px 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 10px 5px 10px;
+
+    width: 100%;
+    height: 8%;
+}
+
+/*Conversation header*/
+.profileAndNameContainer {
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 5px;
+    height: 100%;
+}
+.profileAndNameContainer .profile {
+    background-color: azure;
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
+    margin-right: 3px;
+
+    width: auto;
+    height: 100%;
+}
+.profileAndNameContainer .name {
+    margin-left: 3px;
+
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: bolder;
+}
+.conversationHeader .infoConversationButton {
+    background-color: antiquewhite;
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
+    cursor: pointer;
+
+    width: auto;
+    height: 50%;
+}
+
+/*Chat input container*/
+.chatInputContainer .chatInput { 
+    background-color: #76655088;
+    border: none;
+    border-radius: 20px;
+    margin-right: 5px;
+
+    width: 94%;
+    height: 100%;
+}
+.chatInputContainer .sendButton {
+    box-shadow: none; 
+    border-radius: 50%;
+    margin-left: 5px;
+
+    width: 6%;  
+    height: 100%;
+}
